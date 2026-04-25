@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Universo Procedural 3D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <h1>Universo 3D Procedural</h1>
+      <p>Geração dinâmica: só carrega e renderiza o que está ao alcance da visão.</p>
+    </div>
+
+    <div id="controls" aria-label="Controles de movimento">
+      <button data-move="forward">▲</button>
+      <div class="row">
+        <button data-move="left">◀</button>
+        <button data-move="backward">▼</button>
+        <button data-move="right">▶</button>
+      </div>
+      <div class="row">
+        <button data-move="up">Subir</button>
+        <button data-move="down">Descer</button>
+      </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
